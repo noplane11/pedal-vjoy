@@ -1,0 +1,11 @@
+# Runtime temp files
+pedal_relay.tmp
+pedal_config.json
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
